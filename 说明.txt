@@ -1,0 +1,17 @@
+本地运行、可生成审计包、可出对外报告的 DIKWP-WBAP v1.0 白盒代理审计系统。
+
+系统把 DIKWP 转译成四个可审计层：Purpose Layer / Semantic Layer / Knowledge Layer / Action Layer。它吸收了你前面关于“人类使命 = 保存并提升 DIKWP-bearing life”和“意识不等于报告/语言外壳，而是带利害轻重的统一现在场”的两个锚点，但对外销售时不把它包装成“AI 意识证明”，而是压成高风险 AI Agent 的目的完整性、语义暗信道、知识祖谱和行动权限审计。
+
+外部合规底座对齐了 NIST AI RMF / GenAI Profile、ISO/IEC 42001、EU AI Act、AI Verify / Global AI Assurance Pilot、UK AISI Inspect；语义层特别加入 hidden-signal / subliminal learning、persona shift、semantic drift、prompt indirection 等入口，因为公开研究已经显示同/近基模蒸馏链可能通过语义无关数据传递行为特质，不能只靠内容过滤解决。
+
+已本地跑通 demo，并通过 5 个 pytest 用例：demo 输出、红色 veto、lineage cap、报告层级内容、证据 hash。
+
+交付文件如下：
+
+dikwp_whitebox_agent_audit_system.zip
+
+dikwp_whitebox_agent_audit_system_report.docx
+
+dikwp_whitebox_agent_audit_system_report.pdf
+
+系统包内包含：源码、CLI、FastAPI 外壳、Docker 骨架、政策配置、JSON Schema、两个示例案例、demo 输出、报告模板、证据请求清单、销售与交付 playbook、操作手册、测试用例和对 Inspect 风格评测结果的适配器骨架。当前版本是 v1.0 本地优先交付；进入生产环境时，还需要对接客户的身份系统、对象存储、日志系统、模型评测平台和权限审批流。
